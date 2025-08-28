@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Resumo de tudo</title>
+  <header>
+    <h1>Resumo de tudo</h1>
+    <nav>
+      <ul>
+        <li><a href="#cascata">Cascata</a></li>
+        <li><a href="#especificidade">Especificidade</a></li>
+        <li><a href="#seletores">Seletores</a></li>
+        <li><a href="#pseudo">Pseudo-classes</a></li>
+        <li><a href="#display">Display</a></li>
+        <li><a href="#boxmodel">Box Model</a></li>
+        <li><a href="#boxsizing">Box Sizing</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section id="cascata">
+      <h2>Regra da Cascata</h2>
+      <p>A cascata determina qual estilo será aplicado com base na origem, especificidade e ordem.</p>
+    </section>
+
+    <section id="especificidade">
+      <h2>Especificidade</h2>
+      <ul>
+        <li>Tag: baixa</li>
+        <li>Classe: média</li>
+        <li>ID: alta</li>
+      </ul>
+    </section>
+
+    <section id="seletores">
+      <h2>Combinação de Seletores</h2>
+      <p><strong>.primeiro h1</strong>: qualquer h1 dentro de .primeiro</p>
+      <p><strong>.primeira > h1</strong>: filho direto</p>
+      <p><strong>.primeira h1 + h1</strong>: h1 imediatamente após outro h1</p>
+    </section>
+
+    <section id="pseudo">
+      <h2>Pseudo-classes</h2>
+      <ul>
+        <li>:first-child</li>
+        <li>:last-child</li>
+        <li>:nth-child(n)</li>
+        <li>:nth-of-type(n)</li>
+      </ul>
+    </section>
+
+    <section id="display">
+      <h2>Display Inline vs Block</h2>
+      <p><span class="inline">Inline: span, a</span></p>
+      <p><div class="block">Block: div, p</div></p>
+    </section>
+
+    <section id="boxmodel">
+      <h2>Margin, Padding e Border</h2>
+      <p>Shorthand:</p>
+      <ul>
+        <li>1 valor: todos os lados</li>
+        <li>2 valores: vertical e horizontal</li>
+        <li>3 valores: top, horizontal, bottom</li>
+        <li>4 valores: top, right, bottom, left</li>
+      </ul>
+    </section>
+
+    <section id="boxsizing">
+      <h2>Box Sizing</h2>
+      <p>Com <code>box-sizing: border-box</code>, o padding e border são incluídos na largura total.</p>
+    </section>
+  </main>
+
+</body>
+</html>
